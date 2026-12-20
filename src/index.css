@@ -1,0 +1,174 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow: hidden;
+  }
+
+  code,
+  pre,
+  kbd {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(100, 116, 139, 0.55);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background-color: rgba(71, 85, 105, 0.45);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(100, 116, 139, 0.7);
+}
+
+/* Refined markdown prose styles for Arabic RTL readability */
+.madar-prose {
+  font-size: 0.96rem;
+  line-height: 1.78;
+  overflow-wrap: break-word;
+}
+
+.madar-prose > *:first-child {
+  margin-top: 0;
+}
+
+.madar-prose > *:last-child {
+  margin-bottom: 0;
+}
+
+.madar-prose h1,
+.madar-prose h2,
+.madar-prose h3,
+.madar-prose h4 {
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 1.4em;
+  margin-bottom: 0.55em;
+  letter-spacing: -0.01em;
+}
+
+.madar-prose h1 {
+  font-size: 1.45rem;
+}
+
+.madar-prose h2 {
+  font-size: 1.2rem;
+}
+
+.madar-prose h3 {
+  font-size: 1.05rem;
+}
+
+.madar-prose p {
+  margin-bottom: 0.85em;
+}
+
+.madar-prose ul,
+.madar-prose ol {
+  margin: 0.6em 0 1em;
+  padding-inline-start: 1.5rem;
+}
+
+.madar-prose ul {
+  list-style-type: disc;
+}
+
+.madar-prose ol {
+  list-style-type: decimal;
+}
+
+.madar-prose li {
+  margin-bottom: 0.35em;
+}
+
+.madar-prose blockquote {
+  margin: 1em 0;
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+  background-color: rgba(241, 245, 249, 0.8);
+  color: #334155;
+}
+
+.dark .madar-prose blockquote {
+  background-color: rgba(30, 41, 59, 0.7);
+  color: #cbd5e1;
+}
+
+.madar-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.madar-prose th,
+.madar-prose td {
+  border-bottom: 1px solid rgba(203, 213, 225, 0.7);
+  padding: 0.6rem 0.75rem;
+  text-align: start;
+}
+
+.dark .madar-prose th,
+.dark .madar-prose td {
+  border-bottom-color: rgba(51, 65, 85, 0.85);
+}
+
+.madar-prose th {
+  font-weight: 600;
+  background-color: rgba(248, 250, 252, 0.9);
+}
+
+.dark .madar-prose th {
+  background-color: rgba(15, 23, 42, 0.7);
+}
+
+.madar-prose a {
+  color: #0f766e;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .madar-prose a {
+  color: #2dd4bf;
+}
+
+.madar-prose hr {
+  border: 0;
+  border-top: 1px solid rgba(203, 213, 225, 0.7);
+  margin: 1.5em 0;
+}
+
+.dark .madar-prose hr {
+  border-top-color: rgba(51, 65, 85, 0.85);
+}

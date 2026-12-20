@@ -1,0 +1,6 @@
+{
+  "name": "مدار — منصة الذكاء الاصطناعي الشاملة",
+  "description": "مساحة عمل مجانية موحدة تجمع المحادثة الذكية مع البحث المباشر والتفكير العميق والصوت، الوكيل المستقل متعدد الخطوات، واستوديو البرمجة والمعاينة الحية للملفات التفاعلية.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
